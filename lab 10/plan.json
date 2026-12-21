@@ -1,0 +1,21 @@
+{
+  "distance": 6,
+  "hooks": [
+    {
+      "label": "B",
+      "coordinate": 1
+    },
+    {
+      "label": "D",
+      "coordinate": 7
+    },
+    {
+      "label": "F",
+      "coordinate": 13
+    },
+    {
+      "label": "A",
+      "coordinate": 19
+    }
+  ]
+}

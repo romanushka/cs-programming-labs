@@ -2,7 +2,7 @@ import json
 
 
 def selection_sort(hooks):
-    #Сортирует пары по координате выбором.
+    #Сортирует пары по координате выбором
     for i in range(len(hooks) - 1):
         min_index = i
         for j in range(i + 1, len(hooks)):
@@ -12,7 +12,7 @@ def selection_sort(hooks):
 
 
 def place_pictures(hooks, k, d):
-    #Жадно выбирает до k крючков с промежутками не меньше d.
+    # выбирает до k крючков с промежутками не меньше d
     chosen = [hooks[0]]
     for hook in hooks[1:]:
         if len(chosen) == k:
@@ -23,7 +23,7 @@ def place_pictures(hooks, k, d):
 
 
 def find_max_distance(hooks, k):
-    #Бинарным поиском находит наибольший допустимый промежуток.
+    #Бинарным поиском находит наибольший допустимый промежуток
     left = 1
     right = (hooks[-1][1] - hooks[0][1]) // (k - 1)
     while left < right:
@@ -36,7 +36,7 @@ def find_max_distance(hooks, k):
 
 
 def parse_sizes(line):
-    #Разбирает и проверяет первую строку с n и k.
+    #Разбирает и проверяет первую строку с n и k
     parts = line.split()
     if len(parts) != 2:
         raise ValueError("В первой строке нужны два числа: n и k")
@@ -47,7 +47,7 @@ def parse_sizes(line):
 
 
 def parse_hook(line):
-    #Разбирает и проверяет строку с меткой и координатой.
+    #Разбирает и проверяет строку с меткой и координатой
     parts = line.split()
     if len(parts) != 2:
         raise ValueError("Нужны метка и координата")
@@ -60,7 +60,7 @@ def parse_hook(line):
 
 
 def save_plan(path, distance, plan):
-    #Записывает найденный план в файл JSON.
+    #Записывает найденный план в файл JSON
     data = {
         "distance": distance,
         "hooks": [
